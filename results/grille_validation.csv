@@ -1,0 +1,551 @@
+﻿graine,modele,reglage,ndcg_val
+0,Voisinage article,"{'k': 50, 'mode': 'binaire'}",0.11988407820405707
+0,Voisinage article,"{'k': 50, 'mode': 'log'}",0.12016696641534934
+0,Voisinage article,"{'k': 200, 'mode': 'binaire'}",0.13198651497214942
+0,Voisinage article,"{'k': 200, 'mode': 'log'}",0.1346884079898142
+0,Voisinage article,"{'k': 800, 'mode': 'binaire'}",0.14607955298429146
+0,Voisinage article,"{'k': 800, 'mode': 'log'}",0.14741368888583162
+0,Voisinage article,"{'k': 3200, 'mode': 'binaire'}",0.14605448449721442
+0,Voisinage article,"{'k': 3200, 'mode': 'log'}",0.14846886763769762
+0,Voisinage article,"{'k': 17632, 'mode': 'binaire'}",0.14620556991206354
+0,Voisinage article,"{'k': 17632, 'mode': 'log'}",0.14848269895751234
+0,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 1.0, 'mode': 'log'}",0.1595482305455782
+0,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 1.0, 'mode': 'part'}",0.13394281403679123
+0,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 10.0, 'mode': 'log'}",0.13362341497256344
+0,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 10.0, 'mode': 'part'}",0.16538888600188437
+0,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 20.0, 'mode': 'log'}",0.11337496439560925
+0,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 20.0, 'mode': 'part'}",0.1638427101668067
+0,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 1.0, 'mode': 'log'}",0.14640574673408996
+0,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 1.0, 'mode': 'part'}",0.08461368131221982
+0,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 10.0, 'mode': 'log'}",0.14279017044565823
+0,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 10.0, 'mode': 'part'}",0.16085916608064127
+0,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 20.0, 'mode': 'log'}",0.11728094650033852
+0,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 20.0, 'mode': 'part'}",0.16589160899603608
+0,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 1.0, 'mode': 'log'}",0.1076554775768111
+0,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 1.0, 'mode': 'part'}",0.05891594539529111
+0,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 10.0, 'mode': 'log'}",0.1508964931890013
+0,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 10.0, 'mode': 'part'}",0.1427041447725114
+0,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 20.0, 'mode': 'log'}",0.12789589606567728
+0,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 20.0, 'mode': 'part'}",0.16024481386950828
+0,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 1.0, 'mode': 'log'}",0.05978427429066118
+0,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 1.0, 'mode': 'part'}",0.05927874819512762
+0,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 10.0, 'mode': 'log'}",0.15787567383934228
+0,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 10.0, 'mode': 'part'}",0.1080330926296717
+0,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 20.0, 'mode': 'log'}",0.1434391140387658
+0,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 20.0, 'mode': 'part'}",0.13469519167979885
+0,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 1.0, 'mode': 'log'}",0.15856964288537106
+0,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 1.0, 'mode': 'part'}",0.1389078932802773
+0,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 10.0, 'mode': 'log'}",0.13444294267194848
+0,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 10.0, 'mode': 'part'}",0.16666713251164814
+0,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 20.0, 'mode': 'log'}",0.12031117887461142
+0,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 20.0, 'mode': 'part'}",0.1604746444335699
+0,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 1.0, 'mode': 'log'}",0.1470609247556549
+0,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 1.0, 'mode': 'part'}",0.0841438384076672
+0,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 10.0, 'mode': 'log'}",0.1421023098689917
+0,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 10.0, 'mode': 'part'}",0.16655119652521957
+0,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 20.0, 'mode': 'log'}",0.12601122371781717
+0,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 20.0, 'mode': 'part'}",0.16989035575148398
+0,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 1.0, 'mode': 'log'}",0.10791242712334304
+0,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 1.0, 'mode': 'part'}",0.0586715793763974
+0,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 10.0, 'mode': 'log'}",0.15388863536310446
+0,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 10.0, 'mode': 'part'}",0.14319889518565648
+0,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 20.0, 'mode': 'log'}",0.13485132513532827
+0,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 20.0, 'mode': 'part'}",0.16645905580163148
+0,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 1.0, 'mode': 'log'}",0.05978427429066118
+0,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 1.0, 'mode': 'part'}",0.05927874819512762
+0,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 10.0, 'mode': 'log'}",0.162979833058114
+0,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 10.0, 'mode': 'part'}",0.10796057676391259
+0,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 20.0, 'mode': 'log'}",0.1488704041691894
+0,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 20.0, 'mode': 'part'}",0.13475779869127166
+0,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 1.0, 'mode': 'log'}",0.1475967869537917
+0,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 1.0, 'mode': 'part'}",0.14789571313991176
+0,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 10.0, 'mode': 'log'}",0.1309850981713282
+0,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 10.0, 'mode': 'part'}",0.15883181086360534
+0,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 20.0, 'mode': 'log'}",0.11876227938419777
+0,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 20.0, 'mode': 'part'}",0.15534797611305864
+0,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 1.0, 'mode': 'log'}",0.14775329330013573
+0,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 1.0, 'mode': 'part'}",0.08497014844848458
+0,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 10.0, 'mode': 'log'}",0.1480105053864835
+0,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 10.0, 'mode': 'part'}",0.17045960128803983
+0,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 20.0, 'mode': 'log'}",0.13515200587206827
+0,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 20.0, 'mode': 'part'}",0.17169997239967172
+0,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 1.0, 'mode': 'log'}",0.10798904804352977
+0,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 1.0, 'mode': 'part'}",0.0586715793763974
+0,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 10.0, 'mode': 'log'}",0.1592746183734249
+0,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 10.0, 'mode': 'part'}",0.1434054152309345
+0,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 20.0, 'mode': 'log'}",0.1468121829354096
+0,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 20.0, 'mode': 'part'}",0.16819693511534775
+0,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 1.0, 'mode': 'log'}",0.05978427429066118
+0,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 1.0, 'mode': 'part'}",0.05927874819512762
+0,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 10.0, 'mode': 'log'}",0.1638279852301308
+0,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 10.0, 'mode': 'part'}",0.10840266943217093
+0,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 20.0, 'mode': 'log'}",0.15764810201459556
+0,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 20.0, 'mode': 'part'}",0.13453524314288093
+0,Contenu TF-IDF,"{'df_min': 2, 'mode': 'binaire'}",0.0661904029933012
+0,Contenu TF-IDF,"{'df_min': 2, 'mode': 'log'}",0.06815810371989003
+0,Contenu TF-IDF,"{'df_min': 2, 'mode': 'part'}",0.07595594612599915
+0,Contenu TF-IDF,"{'df_min': 10, 'mode': 'binaire'}",0.09307522015742059
+0,Contenu TF-IDF,"{'df_min': 10, 'mode': 'log'}",0.0943481783840084
+0,Contenu TF-IDF,"{'df_min': 10, 'mode': 'part'}",0.09447522830825508
+0,Contenu TF-IDF,"{'df_min': 40, 'mode': 'binaire'}",0.1058089963339423
+0,Contenu TF-IDF,"{'df_min': 40, 'mode': 'log'}",0.10803652602659354
+0,Contenu TF-IDF,"{'df_min': 40, 'mode': 'part'}",0.10475615938168019
+0,Contenu TF-IDF,"{'df_min': 80, 'mode': 'binaire'}",0.10848642761543663
+0,Contenu TF-IDF,"{'df_min': 80, 'mode': 'log'}",0.11010557120539959
+0,Contenu TF-IDF,"{'df_min': 80, 'mode': 'part'}",0.1055083884423977
+0,Contenu TF-IDF,"{'df_min': 160, 'mode': 'binaire'}",0.10639655084673559
+0,Contenu TF-IDF,"{'df_min': 160, 'mode': 'log'}",0.10712425874037723
+0,Contenu TF-IDF,"{'df_min': 160, 'mode': 'part'}",0.1018733494200873
+0,Contenu TF-IDF,"{'df_min': 320, 'mode': 'binaire'}",0.09184521432272694
+0,Contenu TF-IDF,"{'df_min': 320, 'mode': 'log'}",0.09370229907991331
+0,Contenu TF-IDF,"{'df_min': 320, 'mode': 'part'}",0.09082124458609345
+0,Hybride pondéré,{'a': 0.5},0.1724459565941314
+0,Hybride pondéré,{'a': 0.6},0.17585571672911787
+0,Hybride pondéré,{'a': 0.7},0.17676014884063004
+0,Hybride pondéré,{'a': 0.8},0.1753978487476457
+0,Hybride pondéré,{'a': 0.9},0.17408595722372322
+0,Hybride pondéré,{'a': 0.95},0.173157861102138
+0,Hybride commutation,{'seuil': 1},0.1580749582470292
+0,Hybride commutation,{'seuil': 2},0.14658769784011344
+0,Hybride commutation,{'seuil': 3},0.14241842572060054
+0,Hybride commutation,{'seuil': 5},0.13702483731039303
+1,Voisinage article,"{'k': 50, 'mode': 'binaire'}",0.12034824332862681
+1,Voisinage article,"{'k': 50, 'mode': 'log'}",0.11733918761679848
+1,Voisinage article,"{'k': 200, 'mode': 'binaire'}",0.13433934843320897
+1,Voisinage article,"{'k': 200, 'mode': 'log'}",0.13853575310392827
+1,Voisinage article,"{'k': 800, 'mode': 'binaire'}",0.1491301063743929
+1,Voisinage article,"{'k': 800, 'mode': 'log'}",0.1522675473888994
+1,Voisinage article,"{'k': 3200, 'mode': 'binaire'}",0.15073557998736356
+1,Voisinage article,"{'k': 3200, 'mode': 'log'}",0.15338832306562142
+1,Voisinage article,"{'k': 17632, 'mode': 'binaire'}",0.15082220637795654
+1,Voisinage article,"{'k': 17632, 'mode': 'log'}",0.1532519687528657
+1,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 1.0, 'mode': 'log'}",0.15894231467739278
+1,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 1.0, 'mode': 'part'}",0.1410308178829588
+1,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 10.0, 'mode': 'log'}",0.1305810128030181
+1,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 10.0, 'mode': 'part'}",0.1638577858625392
+1,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 20.0, 'mode': 'log'}",0.1125207109245521
+1,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 20.0, 'mode': 'part'}",0.1600049777566953
+1,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 1.0, 'mode': 'log'}",0.15006322245962156
+1,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 1.0, 'mode': 'part'}",0.08674984640930934
+1,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 10.0, 'mode': 'log'}",0.1394495449248697
+1,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 10.0, 'mode': 'part'}",0.1628770738218116
+1,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 20.0, 'mode': 'log'}",0.11898364830078337
+1,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 20.0, 'mode': 'part'}",0.164200528621978
+1,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 1.0, 'mode': 'log'}",0.11060898899250124
+1,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 1.0, 'mode': 'part'}",0.05546194690814913
+1,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 10.0, 'mode': 'log'}",0.1481254711210103
+1,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 10.0, 'mode': 'part'}",0.14407504642951727
+1,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 20.0, 'mode': 'log'}",0.12663984283416052
+1,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 20.0, 'mode': 'part'}",0.16114429070307254
+1,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 1.0, 'mode': 'log'}",0.06135096543530789
+1,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 1.0, 'mode': 'part'}",0.06035119359148068
+1,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 10.0, 'mode': 'log'}",0.1583592586074012
+1,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 10.0, 'mode': 'part'}",0.11136272678726421
+1,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 20.0, 'mode': 'log'}",0.14250251507662165
+1,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 20.0, 'mode': 'part'}",0.13673924552916408
+1,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 1.0, 'mode': 'log'}",0.15652969357999733
+1,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 1.0, 'mode': 'part'}",0.14680688692202243
+1,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 10.0, 'mode': 'log'}",0.13164929122024674
+1,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 10.0, 'mode': 'part'}",0.16293738481843104
+1,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 20.0, 'mode': 'log'}",0.12025177690285854
+1,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 20.0, 'mode': 'part'}",0.1583271411809303
+1,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 1.0, 'mode': 'log'}",0.1511310651835084
+1,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 1.0, 'mode': 'part'}",0.08678224201374106
+1,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 10.0, 'mode': 'log'}",0.14296827661725892
+1,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 10.0, 'mode': 'part'}",0.16986041272353328
+1,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 20.0, 'mode': 'log'}",0.12879674414542497
+1,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 20.0, 'mode': 'part'}",0.1688835967884537
+1,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 1.0, 'mode': 'log'}",0.11077594584930199
+1,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 1.0, 'mode': 'part'}",0.05546194690814913
+1,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 10.0, 'mode': 'log'}",0.15536141195629807
+1,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 10.0, 'mode': 'part'}",0.14453893138610405
+1,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 20.0, 'mode': 'log'}",0.13711028095760927
+1,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 20.0, 'mode': 'part'}",0.16896667945910962
+1,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 1.0, 'mode': 'log'}",0.06133663895771114
+1,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 1.0, 'mode': 'part'}",0.06035119359148068
+1,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 10.0, 'mode': 'log'}",0.16758293592441828
+1,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 10.0, 'mode': 'part'}",0.11144618669111739
+1,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 20.0, 'mode': 'log'}",0.1518154310910419
+1,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 20.0, 'mode': 'part'}",0.13690069804155455
+1,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 1.0, 'mode': 'log'}",0.1441614613408133
+1,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 1.0, 'mode': 'part'}",0.15325903034000418
+1,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 10.0, 'mode': 'log'}",0.12557174492162976
+1,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 10.0, 'mode': 'part'}",0.15661362175343155
+1,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 20.0, 'mode': 'log'}",0.11731241600037727
+1,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 20.0, 'mode': 'part'}",0.15009647667384718
+1,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 1.0, 'mode': 'log'}",0.15169461729229713
+1,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 1.0, 'mode': 'part'}",0.08775310537116462
+1,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 10.0, 'mode': 'log'}",0.14376933126533908
+1,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 10.0, 'mode': 'part'}",0.17294709719697682
+1,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 20.0, 'mode': 'log'}",0.1329090341082407
+1,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 20.0, 'mode': 'part'}",0.17057614135449375
+1,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 1.0, 'mode': 'log'}",0.11097514692787593
+1,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 1.0, 'mode': 'part'}",0.05546194690814913
+1,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 10.0, 'mode': 'log'}",0.15764785334631037
+1,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 10.0, 'mode': 'part'}",0.14517478472986736
+1,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 20.0, 'mode': 'log'}",0.14373633128220653
+1,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 20.0, 'mode': 'part'}",0.16985045744184216
+1,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 1.0, 'mode': 'log'}",0.061386788998554154
+1,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 1.0, 'mode': 'part'}",0.06035119359148068
+1,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 10.0, 'mode': 'log'}",0.16927751669773677
+1,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 10.0, 'mode': 'part'}",0.11141554780082866
+1,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 20.0, 'mode': 'log'}",0.15889975618722338
+1,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 20.0, 'mode': 'part'}",0.13673339271611862
+1,Contenu TF-IDF,"{'df_min': 2, 'mode': 'binaire'}",0.0689293990572871
+1,Contenu TF-IDF,"{'df_min': 2, 'mode': 'log'}",0.07120865260145397
+1,Contenu TF-IDF,"{'df_min': 2, 'mode': 'part'}",0.08035287492763844
+1,Contenu TF-IDF,"{'df_min': 10, 'mode': 'binaire'}",0.10132876902131521
+1,Contenu TF-IDF,"{'df_min': 10, 'mode': 'log'}",0.10375979945672989
+1,Contenu TF-IDF,"{'df_min': 10, 'mode': 'part'}",0.10624485326367021
+1,Contenu TF-IDF,"{'df_min': 40, 'mode': 'binaire'}",0.11385688810811924
+1,Contenu TF-IDF,"{'df_min': 40, 'mode': 'log'}",0.11549582664310361
+1,Contenu TF-IDF,"{'df_min': 40, 'mode': 'part'}",0.11478689825690035
+1,Contenu TF-IDF,"{'df_min': 80, 'mode': 'binaire'}",0.11292998701447396
+1,Contenu TF-IDF,"{'df_min': 80, 'mode': 'log'}",0.11487790747291904
+1,Contenu TF-IDF,"{'df_min': 80, 'mode': 'part'}",0.11267910017693193
+1,Contenu TF-IDF,"{'df_min': 160, 'mode': 'binaire'}",0.11045587401070436
+1,Contenu TF-IDF,"{'df_min': 160, 'mode': 'log'}",0.11186385004281518
+1,Contenu TF-IDF,"{'df_min': 160, 'mode': 'part'}",0.1079596905454322
+1,Contenu TF-IDF,"{'df_min': 320, 'mode': 'binaire'}",0.09818433502086164
+1,Contenu TF-IDF,"{'df_min': 320, 'mode': 'log'}",0.09964926261517239
+1,Contenu TF-IDF,"{'df_min': 320, 'mode': 'part'}",0.09804466907847093
+1,Hybride pondéré,{'a': 0.5},0.1777915365415078
+1,Hybride pondéré,{'a': 0.6},0.17860877609364514
+1,Hybride pondéré,{'a': 0.7},0.17847690076340128
+1,Hybride pondéré,{'a': 0.8},0.17697761843205195
+1,Hybride pondéré,{'a': 0.9},0.174568713565783
+1,Hybride pondéré,{'a': 0.95},0.17411522035197402
+1,Hybride commutation,{'seuil': 1},0.1533003834898583
+1,Hybride commutation,{'seuil': 2},0.13776552261798822
+1,Hybride commutation,{'seuil': 3},0.1342787124258156
+1,Hybride commutation,{'seuil': 5},0.12922638036786332
+2,Voisinage article,"{'k': 50, 'mode': 'binaire'}",0.11509718935464201
+2,Voisinage article,"{'k': 50, 'mode': 'log'}",0.11518510642828575
+2,Voisinage article,"{'k': 200, 'mode': 'binaire'}",0.128695726175061
+2,Voisinage article,"{'k': 200, 'mode': 'log'}",0.13186748514137003
+2,Voisinage article,"{'k': 800, 'mode': 'binaire'}",0.14006534078490807
+2,Voisinage article,"{'k': 800, 'mode': 'log'}",0.14149623987837476
+2,Voisinage article,"{'k': 3200, 'mode': 'binaire'}",0.14027132226815361
+2,Voisinage article,"{'k': 3200, 'mode': 'log'}",0.1423712888062965
+2,Voisinage article,"{'k': 17632, 'mode': 'binaire'}",0.1400240143275827
+2,Voisinage article,"{'k': 17632, 'mode': 'log'}",0.14242061823865293
+2,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 1.0, 'mode': 'log'}",0.15662692619010096
+2,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 1.0, 'mode': 'part'}",0.13152765079844847
+2,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 10.0, 'mode': 'log'}",0.1361293715688229
+2,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 10.0, 'mode': 'part'}",0.15731119130555787
+2,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 20.0, 'mode': 'log'}",0.11733034548445585
+2,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 20.0, 'mode': 'part'}",0.15715180143988208
+2,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 1.0, 'mode': 'log'}",0.1441813452725726
+2,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 1.0, 'mode': 'part'}",0.08340104428105008
+2,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 10.0, 'mode': 'log'}",0.14039290167005053
+2,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 10.0, 'mode': 'part'}",0.1559089878931345
+2,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 20.0, 'mode': 'log'}",0.12406302654601188
+2,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 20.0, 'mode': 'part'}",0.15788207681024327
+2,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 1.0, 'mode': 'log'}",0.10477449623075276
+2,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 1.0, 'mode': 'part'}",0.056773147742776094
+2,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 10.0, 'mode': 'log'}",0.14926231528808787
+2,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 10.0, 'mode': 'part'}",0.1390455520913135
+2,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 20.0, 'mode': 'log'}",0.1300069989534885
+2,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 20.0, 'mode': 'part'}",0.15532946241775292
+2,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 1.0, 'mode': 'log'}",0.060136297900408364
+2,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 1.0, 'mode': 'part'}",0.05804067794075629
+2,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 10.0, 'mode': 'log'}",0.15499203038441636
+2,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 10.0, 'mode': 'part'}",0.10219327235859743
+2,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 20.0, 'mode': 'log'}",0.1434885899380509
+2,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 20.0, 'mode': 'part'}",0.1303152506532034
+2,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 1.0, 'mode': 'log'}",0.15119546911786294
+2,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 1.0, 'mode': 'part'}",0.13730625359553525
+2,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 10.0, 'mode': 'log'}",0.12905038065227958
+2,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 10.0, 'mode': 'part'}",0.1629031430558156
+2,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 20.0, 'mode': 'log'}",0.1187763479133827
+2,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 20.0, 'mode': 'part'}",0.15618726690120957
+2,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 1.0, 'mode': 'log'}",0.14534925199693818
+2,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 1.0, 'mode': 'part'}",0.08340606369264258
+2,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 10.0, 'mode': 'log'}",0.13826908083386272
+2,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 10.0, 'mode': 'part'}",0.16410925427752046
+2,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 20.0, 'mode': 'log'}",0.1246572825332365
+2,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 20.0, 'mode': 'part'}",0.16581307209854748
+2,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 1.0, 'mode': 'log'}",0.10505353389233657
+2,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 1.0, 'mode': 'part'}",0.056773147742776094
+2,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 10.0, 'mode': 'log'}",0.1498736660481195
+2,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 10.0, 'mode': 'part'}",0.13969158339723536
+2,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 20.0, 'mode': 'log'}",0.1315754053166928
+2,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 20.0, 'mode': 'part'}",0.16110229996489936
+2,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 1.0, 'mode': 'log'}",0.060136297900408364
+2,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 1.0, 'mode': 'part'}",0.05804067794075629
+2,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 10.0, 'mode': 'log'}",0.1579124407694253
+2,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 10.0, 'mode': 'part'}",0.10253041346648456
+2,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 20.0, 'mode': 'log'}",0.14551170820530948
+2,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 20.0, 'mode': 'part'}",0.131295404091808
+2,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 1.0, 'mode': 'log'}",0.14051141978705445
+2,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 1.0, 'mode': 'part'}",0.14246828628577224
+2,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 10.0, 'mode': 'log'}",0.1266738617291254
+2,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 10.0, 'mode': 'part'}",0.15377132264424173
+2,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 20.0, 'mode': 'log'}",0.11668843456681101
+2,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 20.0, 'mode': 'part'}",0.14926236769091322
+2,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 1.0, 'mode': 'log'}",0.146059978959048
+2,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 1.0, 'mode': 'part'}",0.08340485778902833
+2,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 10.0, 'mode': 'log'}",0.1422250604111635
+2,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 10.0, 'mode': 'part'}",0.16371705933641575
+2,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 20.0, 'mode': 'log'}",0.13275746109271896
+2,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 20.0, 'mode': 'part'}",0.1662143614805929
+2,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 1.0, 'mode': 'log'}",0.1049774116336101
+2,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 1.0, 'mode': 'part'}",0.056773147742776094
+2,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 10.0, 'mode': 'log'}",0.15584974528794127
+2,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 10.0, 'mode': 'part'}",0.1400681054807192
+2,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 20.0, 'mode': 'log'}",0.14222055773553455
+2,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 20.0, 'mode': 'part'}",0.1626665498607033
+2,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 1.0, 'mode': 'log'}",0.060153621739433144
+2,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 1.0, 'mode': 'part'}",0.05804067794075629
+2,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 10.0, 'mode': 'log'}",0.16015320602952327
+2,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 10.0, 'mode': 'part'}",0.10259377629760123
+2,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 20.0, 'mode': 'log'}",0.15581082605267446
+2,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 20.0, 'mode': 'part'}",0.13143699400286799
+2,Contenu TF-IDF,"{'df_min': 2, 'mode': 'binaire'}",0.06378646536347872
+2,Contenu TF-IDF,"{'df_min': 2, 'mode': 'log'}",0.06626851789429437
+2,Contenu TF-IDF,"{'df_min': 2, 'mode': 'part'}",0.07413677777855816
+2,Contenu TF-IDF,"{'df_min': 10, 'mode': 'binaire'}",0.09012671236959066
+2,Contenu TF-IDF,"{'df_min': 10, 'mode': 'log'}",0.09339615052416578
+2,Contenu TF-IDF,"{'df_min': 10, 'mode': 'part'}",0.09023018825854799
+2,Contenu TF-IDF,"{'df_min': 40, 'mode': 'binaire'}",0.10140939020273922
+2,Contenu TF-IDF,"{'df_min': 40, 'mode': 'log'}",0.10308268126553484
+2,Contenu TF-IDF,"{'df_min': 40, 'mode': 'part'}",0.10030117952778327
+2,Contenu TF-IDF,"{'df_min': 80, 'mode': 'binaire'}",0.10491731602623056
+2,Contenu TF-IDF,"{'df_min': 80, 'mode': 'log'}",0.10600372459723685
+2,Contenu TF-IDF,"{'df_min': 80, 'mode': 'part'}",0.10237485286386923
+2,Contenu TF-IDF,"{'df_min': 160, 'mode': 'binaire'}",0.10394570337578247
+2,Contenu TF-IDF,"{'df_min': 160, 'mode': 'log'}",0.10394381621693374
+2,Contenu TF-IDF,"{'df_min': 160, 'mode': 'part'}",0.09902091721344013
+2,Contenu TF-IDF,"{'df_min': 320, 'mode': 'binaire'}",0.09338668493617508
+2,Contenu TF-IDF,"{'df_min': 320, 'mode': 'log'}",0.09419690608514039
+2,Contenu TF-IDF,"{'df_min': 320, 'mode': 'part'}",0.09024763865381873
+2,Hybride pondéré,{'a': 0.5},0.1659253255110864
+2,Hybride pondéré,{'a': 0.6},0.16902812068710377
+2,Hybride pondéré,{'a': 0.7},0.16959185863928117
+2,Hybride pondéré,{'a': 0.8},0.1697371054557004
+2,Hybride pondéré,{'a': 0.9},0.16755324734513513
+2,Hybride pondéré,{'a': 0.95},0.16697899607358965
+2,Hybride commutation,{'seuil': 1},0.1550821117137967
+2,Hybride commutation,{'seuil': 2},0.13959379757736762
+2,Hybride commutation,{'seuil': 3},0.13486216565589657
+2,Hybride commutation,{'seuil': 5},0.13242577501091277
+3,Voisinage article,"{'k': 50, 'mode': 'binaire'}",0.11941530014718821
+3,Voisinage article,"{'k': 50, 'mode': 'log'}",0.11865129726689773
+3,Voisinage article,"{'k': 200, 'mode': 'binaire'}",0.13423284540985791
+3,Voisinage article,"{'k': 200, 'mode': 'log'}",0.1379339932905824
+3,Voisinage article,"{'k': 800, 'mode': 'binaire'}",0.14525203084844862
+3,Voisinage article,"{'k': 800, 'mode': 'log'}",0.1479862085959143
+3,Voisinage article,"{'k': 3200, 'mode': 'binaire'}",0.1478778318457624
+3,Voisinage article,"{'k': 3200, 'mode': 'log'}",0.14993240477431735
+3,Voisinage article,"{'k': 17632, 'mode': 'binaire'}",0.14764772591186903
+3,Voisinage article,"{'k': 17632, 'mode': 'log'}",0.15001901150414798
+3,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 1.0, 'mode': 'log'}",0.16174786678222133
+3,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 1.0, 'mode': 'part'}",0.1356995377024323
+3,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 10.0, 'mode': 'log'}",0.13253190603027185
+3,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 10.0, 'mode': 'part'}",0.1639443515370962
+3,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 20.0, 'mode': 'log'}",0.11174267498614862
+3,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 20.0, 'mode': 'part'}",0.1635406822588993
+3,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 1.0, 'mode': 'log'}",0.15037094191576508
+3,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 1.0, 'mode': 'part'}",0.08546648935512903
+3,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 10.0, 'mode': 'log'}",0.13946134117247905
+3,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 10.0, 'mode': 'part'}",0.1597984722453059
+3,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 20.0, 'mode': 'log'}",0.11871175415209113
+3,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 20.0, 'mode': 'part'}",0.16518466717312932
+3,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 1.0, 'mode': 'log'}",0.11217425409968546
+3,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 1.0, 'mode': 'part'}",0.06292821433582528
+3,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 10.0, 'mode': 'log'}",0.14923027131161018
+3,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 10.0, 'mode': 'part'}",0.1439615664151336
+3,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 20.0, 'mode': 'log'}",0.12718323879928844
+3,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 20.0, 'mode': 'part'}",0.1608326720119146
+3,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 1.0, 'mode': 'log'}",0.06607157931152215
+3,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 1.0, 'mode': 'part'}",0.06465971560088621
+3,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 10.0, 'mode': 'log'}",0.15912748391393675
+3,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 10.0, 'mode': 'part'}",0.11214049858880969
+3,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 20.0, 'mode': 'log'}",0.14077613712216483
+3,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 20.0, 'mode': 'part'}",0.1366887244315011
+3,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 1.0, 'mode': 'log'}",0.15676660500507328
+3,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 1.0, 'mode': 'part'}",0.14201883037337815
+3,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 10.0, 'mode': 'log'}",0.13326902752502168
+3,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 10.0, 'mode': 'part'}",0.16214134463853305
+3,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 20.0, 'mode': 'log'}",0.11994277588330123
+3,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 20.0, 'mode': 'part'}",0.15722943844887813
+3,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 1.0, 'mode': 'log'}",0.1510599079035562
+3,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 1.0, 'mode': 'part'}",0.08611496333518621
+3,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 10.0, 'mode': 'log'}",0.1426710406012888
+3,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 10.0, 'mode': 'part'}",0.16569946282291725
+3,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 20.0, 'mode': 'log'}",0.12550044759429554
+3,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 20.0, 'mode': 'part'}",0.16746031191261482
+3,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 1.0, 'mode': 'log'}",0.11236475629134475
+3,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 1.0, 'mode': 'part'}",0.06292821433582528
+3,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 10.0, 'mode': 'log'}",0.15410627555449352
+3,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 10.0, 'mode': 'part'}",0.1453579722296463
+3,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 20.0, 'mode': 'log'}",0.13569246196108428
+3,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 20.0, 'mode': 'part'}",0.16464669692486011
+3,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 1.0, 'mode': 'log'}",0.06607157931152215
+3,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 1.0, 'mode': 'part'}",0.06465971560088621
+3,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 10.0, 'mode': 'log'}",0.16367177147633116
+3,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 10.0, 'mode': 'part'}",0.1129361651866862
+3,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 20.0, 'mode': 'log'}",0.1500665125462173
+3,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 20.0, 'mode': 'part'}",0.1367953207368872
+3,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 1.0, 'mode': 'log'}",0.1445050089032617
+3,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 1.0, 'mode': 'part'}",0.1483840099693978
+3,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 10.0, 'mode': 'log'}",0.1266515950584385
+3,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 10.0, 'mode': 'part'}",0.15431098212704472
+3,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 20.0, 'mode': 'log'}",0.11782961295314642
+3,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 20.0, 'mode': 'part'}",0.148767804139105
+3,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 1.0, 'mode': 'log'}",0.1516225982333671
+3,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 1.0, 'mode': 'part'}",0.0868569996244316
+3,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 10.0, 'mode': 'log'}",0.14424200128252587
+3,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 10.0, 'mode': 'part'}",0.166823905780306
+3,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 20.0, 'mode': 'log'}",0.13357111784167294
+3,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 20.0, 'mode': 'part'}",0.16830641976077623
+3,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 1.0, 'mode': 'log'}",0.11246299727728545
+3,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 1.0, 'mode': 'part'}",0.06292821433582528
+3,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 10.0, 'mode': 'log'}",0.15882516419389672
+3,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 10.0, 'mode': 'part'}",0.14570933800596253
+3,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 20.0, 'mode': 'log'}",0.142040914368559
+3,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 20.0, 'mode': 'part'}",0.16477999829536227
+3,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 1.0, 'mode': 'log'}",0.06608285368420656
+3,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 1.0, 'mode': 'part'}",0.06465971560088621
+3,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 10.0, 'mode': 'log'}",0.16554625848568208
+3,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 10.0, 'mode': 'part'}",0.11289648770929574
+3,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 20.0, 'mode': 'log'}",0.15666008803294662
+3,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 20.0, 'mode': 'part'}",0.13699873710166838
+3,Contenu TF-IDF,"{'df_min': 2, 'mode': 'binaire'}",0.06563252071062696
+3,Contenu TF-IDF,"{'df_min': 2, 'mode': 'log'}",0.06860259106787242
+3,Contenu TF-IDF,"{'df_min': 2, 'mode': 'part'}",0.07681834180733284
+3,Contenu TF-IDF,"{'df_min': 10, 'mode': 'binaire'}",0.09487873951312603
+3,Contenu TF-IDF,"{'df_min': 10, 'mode': 'log'}",0.09632632586174927
+3,Contenu TF-IDF,"{'df_min': 10, 'mode': 'part'}",0.09529743505298918
+3,Contenu TF-IDF,"{'df_min': 40, 'mode': 'binaire'}",0.10704853806402286
+3,Contenu TF-IDF,"{'df_min': 40, 'mode': 'log'}",0.10900126543185858
+3,Contenu TF-IDF,"{'df_min': 40, 'mode': 'part'}",0.10553073036742087
+3,Contenu TF-IDF,"{'df_min': 80, 'mode': 'binaire'}",0.10643741096609077
+3,Contenu TF-IDF,"{'df_min': 80, 'mode': 'log'}",0.10674388194303065
+3,Contenu TF-IDF,"{'df_min': 80, 'mode': 'part'}",0.10313809281370791
+3,Contenu TF-IDF,"{'df_min': 160, 'mode': 'binaire'}",0.10425682468953595
+3,Contenu TF-IDF,"{'df_min': 160, 'mode': 'log'}",0.1043130621978146
+3,Contenu TF-IDF,"{'df_min': 160, 'mode': 'part'}",0.09898545815719577
+3,Contenu TF-IDF,"{'df_min': 320, 'mode': 'binaire'}",0.0918406959400915
+3,Contenu TF-IDF,"{'df_min': 320, 'mode': 'log'}",0.09187430626364912
+3,Contenu TF-IDF,"{'df_min': 320, 'mode': 'part'}",0.08875798927824824
+3,Hybride pondéré,{'a': 0.5},0.17113639992644045
+3,Hybride pondéré,{'a': 0.6},0.17277340273255545
+3,Hybride pondéré,{'a': 0.7},0.1743287301201061
+3,Hybride pondéré,{'a': 0.8},0.172863396885159
+3,Hybride pondéré,{'a': 0.9},0.17110631580566435
+3,Hybride pondéré,{'a': 0.95},0.16978297246810292
+3,Hybride commutation,{'seuil': 1},0.15716704207591847
+3,Hybride commutation,{'seuil': 2},0.14099446751812492
+3,Hybride commutation,{'seuil': 3},0.13698777247862637
+3,Hybride commutation,{'seuil': 5},0.1338110955372982
+4,Voisinage article,"{'k': 50, 'mode': 'binaire'}",0.11907639716400005
+4,Voisinage article,"{'k': 50, 'mode': 'log'}",0.1167251578995932
+4,Voisinage article,"{'k': 200, 'mode': 'binaire'}",0.1349925185818302
+4,Voisinage article,"{'k': 200, 'mode': 'log'}",0.13784791225574536
+4,Voisinage article,"{'k': 800, 'mode': 'binaire'}",0.14859274012616652
+4,Voisinage article,"{'k': 800, 'mode': 'log'}",0.1513421172262624
+4,Voisinage article,"{'k': 3200, 'mode': 'binaire'}",0.14918539409784076
+4,Voisinage article,"{'k': 3200, 'mode': 'log'}",0.1514079838229796
+4,Voisinage article,"{'k': 17632, 'mode': 'binaire'}",0.1493644183851804
+4,Voisinage article,"{'k': 17632, 'mode': 'log'}",0.15146624764125252
+4,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 1.0, 'mode': 'log'}",0.16078809707046776
+4,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 1.0, 'mode': 'part'}",0.13472199243899813
+4,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 10.0, 'mode': 'log'}",0.1312974829760802
+4,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 10.0, 'mode': 'part'}",0.16495012189572242
+4,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 20.0, 'mode': 'log'}",0.1106787096158121
+4,ALS implicite,"{'facteurs': 32, 'lam': 10.0, 'alpha': 20.0, 'mode': 'part'}",0.16019767659750123
+4,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 1.0, 'mode': 'log'}",0.14922785082900053
+4,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 1.0, 'mode': 'part'}",0.08306654704409208
+4,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 10.0, 'mode': 'log'}",0.14101852800694462
+4,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 10.0, 'mode': 'part'}",0.1595746835319698
+4,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 20.0, 'mode': 'log'}",0.11773742898125607
+4,ALS implicite,"{'facteurs': 32, 'lam': 50.0, 'alpha': 20.0, 'mode': 'part'}",0.16423428841044016
+4,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 1.0, 'mode': 'log'}",0.108163115739121
+4,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 1.0, 'mode': 'part'}",0.059672349188448076
+4,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 10.0, 'mode': 'log'}",0.1501768125271898
+4,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 10.0, 'mode': 'part'}",0.142842503050128
+4,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 20.0, 'mode': 'log'}",0.12888934706858668
+4,ALS implicite,"{'facteurs': 32, 'lam': 100.0, 'alpha': 20.0, 'mode': 'part'}",0.16000133509082007
+4,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 1.0, 'mode': 'log'}",0.06259871215327713
+4,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 1.0, 'mode': 'part'}",0.06158793742930867
+4,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 10.0, 'mode': 'log'}",0.1598509339657479
+4,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 10.0, 'mode': 'part'}",0.10663314392621584
+4,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 20.0, 'mode': 'log'}",0.14514698275459403
+4,ALS implicite,"{'facteurs': 32, 'lam': 200.0, 'alpha': 20.0, 'mode': 'part'}",0.13261345872726307
+4,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 1.0, 'mode': 'log'}",0.15593183516651601
+4,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 1.0, 'mode': 'part'}",0.13907122334276836
+4,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 10.0, 'mode': 'log'}",0.12674914020776623
+4,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 10.0, 'mode': 'part'}",0.16183392451844808
+4,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 20.0, 'mode': 'log'}",0.11504162637420802
+4,ALS implicite,"{'facteurs': 64, 'lam': 10.0, 'alpha': 20.0, 'mode': 'part'}",0.1590328334890496
+4,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 1.0, 'mode': 'log'}",0.14986394393972724
+4,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 1.0, 'mode': 'part'}",0.08317990502069685
+4,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 10.0, 'mode': 'log'}",0.14067749179686057
+4,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 10.0, 'mode': 'part'}",0.16129938669217814
+4,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 20.0, 'mode': 'log'}",0.12341270532522527
+4,ALS implicite,"{'facteurs': 64, 'lam': 50.0, 'alpha': 20.0, 'mode': 'part'}",0.16484710919711792
+4,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 1.0, 'mode': 'log'}",0.10834548043516185
+4,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 1.0, 'mode': 'part'}",0.059672349188448076
+4,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 10.0, 'mode': 'log'}",0.15145498564080667
+4,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 10.0, 'mode': 'part'}",0.14407608945164727
+4,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 20.0, 'mode': 'log'}",0.13281133487020824
+4,ALS implicite,"{'facteurs': 64, 'lam': 100.0, 'alpha': 20.0, 'mode': 'part'}",0.161395816476273
+4,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 1.0, 'mode': 'log'}",0.06265102767399824
+4,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 1.0, 'mode': 'part'}",0.06158793742930867
+4,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 10.0, 'mode': 'log'}",0.16484015871110808
+4,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 10.0, 'mode': 'part'}",0.1069045993497055
+4,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 20.0, 'mode': 'log'}",0.1484204941995096
+4,ALS implicite,"{'facteurs': 64, 'lam': 200.0, 'alpha': 20.0, 'mode': 'part'}",0.1335925265548937
+4,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 1.0, 'mode': 'log'}",0.14255743831317422
+4,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 1.0, 'mode': 'part'}",0.14321530713871286
+4,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 10.0, 'mode': 'log'}",0.12278705040464297
+4,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 10.0, 'mode': 'part'}",0.15297234611529079
+4,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 20.0, 'mode': 'log'}",0.11595390066941215
+4,ALS implicite,"{'facteurs': 128, 'lam': 10.0, 'alpha': 20.0, 'mode': 'part'}",0.14623725543465343
+4,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 1.0, 'mode': 'log'}",0.14984865147017953
+4,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 1.0, 'mode': 'part'}",0.08331467860479322
+4,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 10.0, 'mode': 'log'}",0.13871802166548042
+4,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 10.0, 'mode': 'part'}",0.16602273151676705
+4,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 20.0, 'mode': 'log'}",0.13021285582582787
+4,ALS implicite,"{'facteurs': 128, 'lam': 50.0, 'alpha': 20.0, 'mode': 'part'}",0.16462833554102418
+4,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 1.0, 'mode': 'log'}",0.10834747147310109
+4,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 1.0, 'mode': 'part'}",0.059672349188448076
+4,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 10.0, 'mode': 'log'}",0.15307711379470726
+4,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 10.0, 'mode': 'part'}",0.14436130765262656
+4,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 20.0, 'mode': 'log'}",0.13693106278529632
+4,ALS implicite,"{'facteurs': 128, 'lam': 100.0, 'alpha': 20.0, 'mode': 'part'}",0.16387485301240412
+4,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 1.0, 'mode': 'log'}",0.06266242030017104
+4,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 1.0, 'mode': 'part'}",0.06158793742930867
+4,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 10.0, 'mode': 'log'}",0.16644599766965432
+4,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 10.0, 'mode': 'part'}",0.10688322574976168
+4,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 20.0, 'mode': 'log'}",0.15449989474767445
+4,ALS implicite,"{'facteurs': 128, 'lam': 200.0, 'alpha': 20.0, 'mode': 'part'}",0.134013447155802
+4,Contenu TF-IDF,"{'df_min': 2, 'mode': 'binaire'}",0.06142120802339409
+4,Contenu TF-IDF,"{'df_min': 2, 'mode': 'log'}",0.0649008352573132
+4,Contenu TF-IDF,"{'df_min': 2, 'mode': 'part'}",0.07544904257940063
+4,Contenu TF-IDF,"{'df_min': 10, 'mode': 'binaire'}",0.09245426660840561
+4,Contenu TF-IDF,"{'df_min': 10, 'mode': 'log'}",0.09474249556482935
+4,Contenu TF-IDF,"{'df_min': 10, 'mode': 'part'}",0.09400071067864668
+4,Contenu TF-IDF,"{'df_min': 40, 'mode': 'binaire'}",0.10566222211893439
+4,Contenu TF-IDF,"{'df_min': 40, 'mode': 'log'}",0.10698100215637855
+4,Contenu TF-IDF,"{'df_min': 40, 'mode': 'part'}",0.10159514639820673
+4,Contenu TF-IDF,"{'df_min': 80, 'mode': 'binaire'}",0.10521987637758383
+4,Contenu TF-IDF,"{'df_min': 80, 'mode': 'log'}",0.10588530718564752
+4,Contenu TF-IDF,"{'df_min': 80, 'mode': 'part'}",0.09980430058616037
+4,Contenu TF-IDF,"{'df_min': 160, 'mode': 'binaire'}",0.1013995345074103
+4,Contenu TF-IDF,"{'df_min': 160, 'mode': 'log'}",0.10177686681050825
+4,Contenu TF-IDF,"{'df_min': 160, 'mode': 'part'}",0.09690193444784173
+4,Contenu TF-IDF,"{'df_min': 320, 'mode': 'binaire'}",0.09123435951323121
+4,Contenu TF-IDF,"{'df_min': 320, 'mode': 'log'}",0.09285058091225709
+4,Contenu TF-IDF,"{'df_min': 320, 'mode': 'part'}",0.08756545472881805
+4,Hybride pondéré,{'a': 0.5},0.16516498911396152
+4,Hybride pondéré,{'a': 0.6},0.16841316112538873
+4,Hybride pondéré,{'a': 0.7},0.16981315912241607
+4,Hybride pondéré,{'a': 0.8},0.170141857474922
+4,Hybride pondéré,{'a': 0.9},0.16933086552557935
+4,Hybride pondéré,{'a': 0.95},0.16706017345694002
+4,Hybride commutation,{'seuil': 1},0.1634608835357388
+4,Hybride commutation,{'seuil': 2},0.15431639904289837
+4,Hybride commutation,{'seuil': 3},0.15132396095557624
+4,Hybride commutation,{'seuil': 5},0.14766753006198338

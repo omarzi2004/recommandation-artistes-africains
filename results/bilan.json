@@ -1,0 +1,33 @@
+{
+ "parametres_retenus": {
+  "Longue traîne (témoin)": 0.7,
+  "Goût personnel (cours)": 0.9,
+  "Bonus pour tous": 0.5,
+  "Places réservées, fin de liste": 1.0
+ },
+ "budget": 0.05,
+ "ecarts_ndcg": {
+  "Hybride pondéré - ALS implicite": [
+   0.0062044839705534365,
+   0.004915960499280398,
+   0.007557758586244628
+  ],
+  "ALS implicite - Voisinage article": [
+   0.027235274885653114,
+   0.024335470130650665,
+   0.030272849256735616
+  ],
+  "Hybride pondéré - Popularité": [
+   0.17352799087168827,
+   0.1677769998560617,
+   0.17907564468765755
+  ]
+ },
+ "auditeurs_africains": 80,
+ "als_manuel_vs_bibliotheque": [
+  0.2504833361001747,
+  0.2501971845398775
+ ],
+ "base": "Hybride pondéré",
+ "africains_retrouves_plus_ecoute_pour_tous": 7.8
+}

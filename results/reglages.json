@@ -1,0 +1,112 @@
+{
+ "0": {
+  "Voisinage article": {
+   "k": 17632,
+   "mode": "log"
+  },
+  "ALS implicite": {
+   "facteurs": 128,
+   "lam": 50.0,
+   "alpha": 20.0,
+   "mode": "part"
+  },
+  "Contenu TF-IDF": {
+   "df_min": 80,
+   "mode": "log"
+  },
+  "Hybride pondéré": {
+   "a": 0.7
+  },
+  "Hybride commutation": {
+   "seuil": 1
+  }
+ },
+ "1": {
+  "Voisinage article": {
+   "k": 3200,
+   "mode": "log"
+  },
+  "ALS implicite": {
+   "facteurs": 128,
+   "lam": 50.0,
+   "alpha": 10.0,
+   "mode": "part"
+  },
+  "Contenu TF-IDF": {
+   "df_min": 40,
+   "mode": "log"
+  },
+  "Hybride pondéré": {
+   "a": 0.6
+  },
+  "Hybride commutation": {
+   "seuil": 1
+  }
+ },
+ "2": {
+  "Voisinage article": {
+   "k": 17632,
+   "mode": "log"
+  },
+  "ALS implicite": {
+   "facteurs": 128,
+   "lam": 50.0,
+   "alpha": 20.0,
+   "mode": "part"
+  },
+  "Contenu TF-IDF": {
+   "df_min": 80,
+   "mode": "log"
+  },
+  "Hybride pondéré": {
+   "a": 0.8
+  },
+  "Hybride commutation": {
+   "seuil": 1
+  }
+ },
+ "3": {
+  "Voisinage article": {
+   "k": 17632,
+   "mode": "log"
+  },
+  "ALS implicite": {
+   "facteurs": 128,
+   "lam": 50.0,
+   "alpha": 20.0,
+   "mode": "part"
+  },
+  "Contenu TF-IDF": {
+   "df_min": 40,
+   "mode": "log"
+  },
+  "Hybride pondéré": {
+   "a": 0.7
+  },
+  "Hybride commutation": {
+   "seuil": 1
+  }
+ },
+ "4": {
+  "Voisinage article": {
+   "k": 17632,
+   "mode": "log"
+  },
+  "ALS implicite": {
+   "facteurs": 128,
+   "lam": 200.0,
+   "alpha": 10.0,
+   "mode": "log"
+  },
+  "Contenu TF-IDF": {
+   "df_min": 40,
+   "mode": "log"
+  },
+  "Hybride pondéré": {
+   "a": 0.8
+  },
+  "Hybride commutation": {
+   "seuil": 1
+  }
+ }
+}

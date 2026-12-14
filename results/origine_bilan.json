@@ -1,0 +1,76 @@
+{
+ "comptes": {
+  "non repéré": 17365,
+  "africain": 113,
+  "non africain": 87,
+  "diaspora": 59,
+  "inconnu": 8
+ },
+ "examines": 267,
+ "etiquettes": {
+  "reperes": 90,
+  "precision": 0.6,
+  "rappel": 0.4778761061946903
+ },
+ "wikidata": {
+  "reperes": 191,
+  "precision": 0.4607329842931937,
+  "rappel": 0.7787610619469026
+ },
+ "union": {
+  "reperes": 240,
+  "precision": 0.42083333333333334,
+  "rappel": 0.8938053097345132
+ },
+ "intersection": {
+  "reperes": 41,
+  "precision": 1.0,
+  "rappel": 0.36283185840707965
+ },
+ "ajoutes_a_la_relecture": 12,
+ "kappa_etiquettes_wikidata": 0.2868665008743525,
+ "africains": {
+  "artistes": 113,
+  "part_catalogue": 0.006408802177858439,
+  "auditeurs_total": 169,
+  "part_relations": 0.0018204537130792598,
+  "un_seul_auditeur": 95,
+  "auditeurs_distincts": 81,
+  "sans_etiquette": 33,
+  "top": [
+   [
+    "Seether",
+    29
+   ],
+   [
+    "Die Antwoord",
+    5
+   ],
+   [
+    "Fela Kuti",
+    4
+   ],
+   [
+    "Amadou & Mariam",
+    3
+   ],
+   [
+    "Tinariwen",
+    3
+   ],
+   [
+    "عمر دياب",
+    3
+   ],
+   [
+    "Nneka",
+    3
+   ],
+   [
+    "Keziah Jones",
+    3
+   ]
+  ]
+ },
+ "catalogue_un_seul_auditeur": 0.605660163339383
+}

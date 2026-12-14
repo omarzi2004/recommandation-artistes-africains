@@ -1,0 +1,106 @@
+﻿graine,modele,groupe,NDCG,n
+0,Aléatoire,goûts de niche,0.0006267255536939712,625
+0,Aléatoire,intermédiaires,0.000262331607518096,626
+0,Aléatoire,goûts grand public,0.0009594708415439544,626
+0,Popularité,goûts de niche,0.010712527647092566,625
+0,Popularité,intermédiaires,0.04094821487266137,626
+0,Popularité,goûts grand public,0.1879379875122412,626
+0,Voisinage article,goûts de niche,0.12448047347165402,625
+0,Voisinage article,intermédiaires,0.20378391893031997,626
+0,Voisinage article,goûts grand public,0.31731152390518486,626
+0,ALS implicite,goûts de niche,0.1637514409995797,625
+0,ALS implicite,intermédiaires,0.2323673303758507,626
+0,ALS implicite,goûts grand public,0.35433469000212503,626
+0,Contenu TF-IDF,goûts de niche,0.08970435467866872,625
+0,Contenu TF-IDF,intermédiaires,0.1299026993417121,626
+0,Contenu TF-IDF,goûts grand public,0.24962227135391707,626
+0,Hybride pondéré,goûts de niche,0.17508723764021944,625
+0,Hybride pondéré,intermédiaires,0.23306191807451812,626
+0,Hybride pondéré,goûts grand public,0.3567952954530035,626
+0,Hybride commutation,goûts de niche,0.15324442752350548,625
+0,Hybride commutation,intermédiaires,0.21362033194800095,626
+0,Hybride commutation,goûts grand public,0.34815969074104663,626
+1,Aléatoire,goûts de niche,0.00040389940444916523,626
+1,Aléatoire,intermédiaires,0.0010239106289786125,625
+1,Aléatoire,goûts grand public,0.0006046340556974165,626
+1,Popularité,goûts de niche,0.01197937390724125,626
+1,Popularité,intermédiaires,0.04060053537810522,625
+1,Popularité,goûts grand public,0.18241247140487615,626
+1,Voisinage article,goûts de niche,0.1340159804346617,626
+1,Voisinage article,intermédiaires,0.1958737624725938,625
+1,Voisinage article,goûts grand public,0.30852550420925784,626
+1,ALS implicite,goûts de niche,0.16046002934434797,626
+1,ALS implicite,intermédiaires,0.22454082320442054,625
+1,ALS implicite,goûts grand public,0.3459398309986585,626
+1,Contenu TF-IDF,goûts de niche,0.09068435949778866,626
+1,Contenu TF-IDF,intermédiaires,0.1298973201989431,625
+1,Contenu TF-IDF,goûts grand public,0.2490287132864716,626
+1,Hybride pondéré,goûts de niche,0.17367030686892368,626
+1,Hybride pondéré,intermédiaires,0.22967113020363195,625
+1,Hybride pondéré,goûts grand public,0.3442658372315729,626
+1,Hybride commutation,goûts de niche,0.14775955421527284,626
+1,Hybride commutation,intermédiaires,0.20069044894875024,625
+1,Hybride commutation,goûts grand public,0.3335360878862876,626
+2,Aléatoire,goûts de niche,0.00021674991276544143,626
+2,Aléatoire,intermédiaires,0.00038310537088418427,625
+2,Aléatoire,goûts grand public,0.0012580141777829778,626
+2,Popularité,goûts de niche,0.011586524030073908,626
+2,Popularité,intermédiaires,0.038730471981740594,625
+2,Popularité,goûts grand public,0.1851461300394185,626
+2,Voisinage article,goûts de niche,0.1296446952177291,626
+2,Voisinage article,intermédiaires,0.2074332487798768,625
+2,Voisinage article,goûts grand public,0.32373113445776086,626
+2,ALS implicite,goûts de niche,0.1632240815615024,626
+2,ALS implicite,intermédiaires,0.2230813996285673,625
+2,ALS implicite,goûts grand public,0.3591662344997653,626
+2,Contenu TF-IDF,goûts de niche,0.0871429778230969,626
+2,Contenu TF-IDF,intermédiaires,0.13173553712542965,625
+2,Contenu TF-IDF,goûts grand public,0.25572376634432237,626
+2,Hybride pondéré,goûts de niche,0.1710550552110149,626
+2,Hybride pondéré,intermédiaires,0.23008574636756274,625
+2,Hybride pondéré,goûts grand public,0.36317183699070593,626
+2,Hybride commutation,goûts de niche,0.149521487606339,626
+2,Hybride commutation,intermédiaires,0.21002329224811847,625
+2,Hybride commutation,goûts grand public,0.3545854224198768,626
+3,Aléatoire,goûts de niche,0.0005243466628217095,626
+3,Aléatoire,intermédiaires,0.0005512065811397978,624
+3,Aléatoire,goûts grand public,0.0005999339781361725,627
+3,Popularité,goûts de niche,0.013408453107069843,626
+3,Popularité,intermédiaires,0.04361721575892351,624
+3,Popularité,goûts grand public,0.1707639280914097,627
+3,Voisinage article,goûts de niche,0.13070637691377338,626
+3,Voisinage article,intermédiaires,0.20803170761420092,624
+3,Voisinage article,goûts grand public,0.3139712482333086,627
+3,ALS implicite,goûts de niche,0.16309577370381753,626
+3,ALS implicite,intermédiaires,0.22221863208745996,624
+3,ALS implicite,goûts grand public,0.3521442899709528,627
+3,Contenu TF-IDF,goûts de niche,0.08632918224190948,626
+3,Contenu TF-IDF,intermédiaires,0.1314385268035796,624
+3,Contenu TF-IDF,goûts grand public,0.25006610112552735,627
+3,Hybride pondéré,goûts de niche,0.17261465449877128,626
+3,Hybride pondéré,intermédiaires,0.23050838405228774,624
+3,Hybride pondéré,goûts grand public,0.3539592648396899,627
+3,Hybride commutation,goûts de niche,0.1542686999990607,626
+3,Hybride commutation,intermédiaires,0.20771324793739845,624
+3,Hybride commutation,goûts grand public,0.3444904522773528,627
+4,Aléatoire,goûts de niche,0.000860839763870298,626
+4,Aléatoire,intermédiaires,0.0008258265597234473,625
+4,Aléatoire,goûts grand public,0.0006201679677659802,626
+4,Popularité,goûts de niche,0.010946760376286451,626
+4,Popularité,intermédiaires,0.04121621642114859,625
+4,Popularité,goûts grand public,0.18590813211129442,626
+4,Voisinage article,goûts de niche,0.13418036326787694,626
+4,Voisinage article,intermédiaires,0.21834345416940523,625
+4,Voisinage article,goûts grand public,0.32736485777656354,626
+4,ALS implicite,goûts de niche,0.1543996767041998,626
+4,ALS implicite,intermédiaires,0.21961813773508992,625
+4,ALS implicite,goûts grand public,0.34748737499907206,626
+4,Contenu TF-IDF,goûts de niche,0.09491752459863091,626
+4,Contenu TF-IDF,intermédiaires,0.12810675345574452,625
+4,Contenu TF-IDF,goûts grand public,0.26134454563473497,626
+4,Hybride pondéré,goûts de niche,0.16542447380326775,626
+4,Hybride pondéré,intermédiaires,0.22619149426220375,625
+4,Hybride pondéré,goûts grand public,0.3533563921065516,626
+4,Hybride commutation,goûts de niche,0.1506265782455249,626
+4,Hybride commutation,intermédiaires,0.21389676910633101,625
+4,Hybride commutation,goûts grand public,0.3468734876056802,626

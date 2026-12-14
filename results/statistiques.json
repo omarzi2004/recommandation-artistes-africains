@@ -1,0 +1,17 @@
+{
+ "utilisateurs": 1892,
+ "artistes": 17632,
+ "relations": 92834,
+ "densite": 0.002782815119924182,
+ "part_top10pc": 0.7004222590861107,
+ "un_auditeur": 0.605660163339383,
+ "artistes_par_utilisateur_mediane": 50.0,
+ "utilisateurs_50_artistes": 0.9667019027484144,
+ "ecoutes_mediane": 260.0,
+ "ecoutes_max": 352698,
+ "artistes_sans_etiquette": 0.31187613430127037,
+ "attributions": 184941,
+ "auditeurs_moyen": 5.265086206896552,
+ "africains_caches": 36.0,
+ "africains_invisibles": 19.8
+}
