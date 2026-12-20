@@ -1,4 +1,4 @@
-# LISEZMOI : la place des artistes africains dans la recommandation musicale
+# PROJET : la place des artistes africains dans la recommandation musicale
 
 Projet de groupe MIAD-EC133, sujet B. Membres : ROUZAQUI OMAR, LY AMADOU MOCTAR, DIOP THIERNO, EBEH OLUWADARA EMMANUEL.
 
