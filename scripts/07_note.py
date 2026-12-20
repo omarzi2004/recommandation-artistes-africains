@@ -166,14 +166,14 @@ HTML = f"""<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Not
 <ul><li><b>Population.</b> Les données datent de 2011 et viennent d'utilisateurs de Last.fm, pas d'auditeurs sénégalais. Nous montrons une méthode ; les chiffres seraient différents à Dakar, où les artistes africains auraient beaucoup plus d'écoutes.</li>
 <li><b>Évaluation hors ligne.</b> Une découverte appréciée, mais absente des données, compte comme une erreur. Le coût en NDCG n'est donc pas une perte d'auditeurs : seul un test en ligne peut la mesurer.</li>
 <li><b>Petits effectifs.</b> Les résultats sur la pertinence des artistes africains reposent sur environ {f(st['africains_caches'], 0)} écoutes cachées par graine.</li>
-<li><b>Étiquetage.</b> Les décisions ont été préparées avec un assistant d'IA. Elles n'ont pas été vérifiées par deux annotateurs humains indépendants. Certains cas restent discutables, comme un artiste né à Lagos et installé en Europe.</li>
+<li><b>Étiquetage.</b> Les étiquettes sont attribuées à l'aide d'un assistant IA et verifier par Oluwadara Emmanuel EBEH. Certains cas restent discutables, comme un artiste né à Lagos et installé en Europe.</li>
 <li><b>Une catégorie trop large.</b> « Africain » réunit le gnawa, l'afrobeat et le rock sud-africain. Une radio de Dakar pourrait préférer une place pour les artistes sénégalais : notre jeu n'en contient que {n_sen}.</li></ul>
 <p><b>Données personnelles (loi n° 2008-12).</b> Le jeu est pseudonymisé et réservé à un usage non commercial. Une vraie radio devrait informer ses auditeurs, limiter la collecte et la durée de conservation, et vérifier ses formalités auprès de la CDP. Les écoutes peuvent aussi révéler des aspects sensibles : notre catalogue contient un récitateur du Coran. L'origine doit donc rester un attribut public de l'artiste, jamais une déduction sur l'auditeur.</p>
 
 <h2>9. Conclusion et perspectives</h2>
 <p>Le modèle le plus précis efface presque les artistes africains. Une règle simple, une place sur dix, leur rend une visibilité réelle pour un coût limité et mesuré. Trois suites nous semblent utiles : répartir l'exposition entre davantage d'artistes africains, remplacer les étiquettes par des descriptions audio ou textuelles, et refaire l'étude sur des écoutes sénégalaises datées.</p>
 
-<p>Outil d'IA utilisé : Claude (Anthropic), pour le code, l'étiquetage des artistes et la rédaction.</p>
+<p>Outil d'IA utilisé : Claude (Anthropic), pour le code et l'étiquetage des artistes.</p>
 
 <h2>Références</h2>
 <ul class="ref"><li>Abdollahpouri H., Burke R., Mobasher B. (2019). Managing Popularity Bias in Recommender Systems with Personalized Re-ranking. FLAIRS. arXiv:1901.07555.</li>
